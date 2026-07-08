@@ -40,7 +40,7 @@ export default function Gallery() {
           </p>
         </div>
 
-        <div className="flex gap-2 mb-10" data-aos="fade-up">
+        <div className="flex flex-wrap gap-2 mb-10" data-aos="fade-up">
           {[
             { key: 'all', label: t.gallery.filter_all },
             { key: 'brand', label: t.gallery.filter_brand },
